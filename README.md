@@ -28,10 +28,6 @@ The application allows users to search Pokemon by name, fetch details from the P
 - Spring Data Redis
 - Maven
 
-## Frontend
-- React
-- Axios
-- CSS
 
 ## Cache
 - Redis
