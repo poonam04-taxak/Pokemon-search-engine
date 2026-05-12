@@ -68,6 +68,20 @@ GET /api/pokemon/pikachu
 ```
 
 ---
+## Sample Response
+{
+  "name": "pikachu",
+  "height": 4,
+  "weight": 60,
+  "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+  "abilities": [
+    "static",
+    "lightning-rod"
+  ],
+  "types": [
+    "electric"
+  ]
+}
 
 # Redis Caching
 
@@ -82,7 +96,13 @@ The application stores Pokemon responses in Redis to improve performance for rep
 
 ---
 
+## Cache Behaviour
+First request → Data fetched from PokeAPI
+Repeated request → Data served from Redis cache
+
 # How to Run Locally
+git clone <your-repository-url>
+cd pokemon-search-engine 
 
 ## Start Redis
 
@@ -106,6 +126,11 @@ http://localhost:8080
 ```
 
 ---
+## Redis Setup (Docker)
+
+Run Redis using Docker:
+docker run --name redis-container -p 6379:6379 -d redis
+
 
 # Future Improvements
 
