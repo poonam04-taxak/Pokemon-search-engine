@@ -1,21 +1,29 @@
 # Pokemon Search Engine (Pokedex)
 
-A simple full-stack Pokemon search application built using Spring Boot, React, and Redis.
+A backend-focused Pokemon search application built using Spring Boot and Redis.
 
-The application allows users to search Pokemon by name, fetch details from the PokeAPI, and improve performance using Redis caching.
+The application allows users to search Pokemon by name, fetch details from the external PokeAPI, and improve performance using Redis caching.
 
 ---
 
-# Features
+# Current Status
+
+- Backend implementation completed
+- Redis caching implemented
+- Frontend is currently in progress
+
+---
+
+# Features Implemented
 
 - Search Pokemon by name
 - Fetch data from external PokeAPI
 - Redis caching for repeated searches
 - Cache expiry support
 - RESTful APIs
-- Error handling
-- Loading spinner in frontend
-- Responsive UI
+- Global exception handling
+- Input validation
+- Logging support
 
 ---
 
@@ -27,7 +35,6 @@ The application allows users to search Pokemon by name, fetch details from the P
 - Spring Web
 - Spring Data Redis
 - Maven
-
 
 ## Cache
 - Redis
@@ -67,47 +74,17 @@ GET /api/pokemon/pikachu
 The application stores Pokemon responses in Redis to improve performance for repeated searches.
 
 ## Cache Features
+
 - TTL based expiry
 - Faster repeated queries
 - Reduced external API calls
-- LRU eviction policy supported
+- LRU eviction policy support
 
 ---
 
 # How to Run Locally
 
-## Backend
-
-```bash
-cd backend
-mvn spring-boot:run
-```
-
-Backend runs on:
-```text
-http://localhost:8080
-```
-
----
-
-## Frontend
-
-```bash
-cd frontend
-npm install
-npm start
-```
-
-Frontend runs on:
-```text
-http://localhost:3000
-```
-
----
-
-## Redis
-
-Start Redis server locally:
+## Start Redis
 
 ```bash
 redis-server
@@ -115,13 +92,27 @@ redis-server
 
 ---
 
+## Run Backend
+
+```bash
+cd backend
+mvn spring-boot:run
+```
+
+Backend runs on:
+
+```text
+http://localhost:8080
+```
+
+---
 
 # Future Improvements
 
+- Complete frontend UI
 - Add search history
 - Add Pokemon comparison
 - Add favorite Pokemon feature
-- Add pagination
 
 ---
 
